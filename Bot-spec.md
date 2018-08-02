@@ -6,7 +6,7 @@ The game engine will call your script and send in the current game state on STDI
 
 # Output
 
-On STDOUT, write which actions you want your bot to take. See [Actions][] for a list of valid actions. You must output exactly two actions. Actions are whitespace separated, and will be evaluated in order. 
+On STDOUT, write which actions you want your bot to take. See [[Actions]] for a list of valid actions. You must output exactly two actions. Actions are whitespace separated, and will be evaluated in order. 
 
 # Example
 
