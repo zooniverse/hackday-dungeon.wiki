@@ -1,4 +1,6 @@
-Sample:
+An up to date list of events can always be found in https://github.com/zooniverse/hackday-dungeon/blob/master/engine/src/robommo/events.cr in the bodies of the `as_json` methods.
+
+### Sample
 
 ```json
 {
